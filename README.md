@@ -25,7 +25,7 @@ Run this command:
 flygraph --version
 ```
 
-The command prints the installed version, for example `flygraph 0.2.0`.
+The command prints JSON with the installed version, for example `{"ok":true,"name":"flygraph","version":"2.2.1"}`.
 
 ## Upgrade
 
@@ -52,7 +52,7 @@ brew untap flygraph-ai/tap
 
 ## Source
 
-The release archives are on the [flygraph-cli releases page](https://github.com/flygraph-ai/flygraph-cli/releases).
+The release archives are on the [flygraph releases page](https://github.com/flygraph-ai/flygraph/releases).
 Each release has a `SHA256SUMS.txt` file with the SHA-256 checksum of each archive.
 
 License: MIT

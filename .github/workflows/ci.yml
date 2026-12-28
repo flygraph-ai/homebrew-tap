@@ -46,5 +46,5 @@ jobs:
         run: brew test --verbose flygraph-ai/tap/flygraph
       - name: Verify installed binary
         run: |
-          test "$(flygraph --version)" = "flygraph $(brew info --json=v2 flygraph-ai/tap/flygraph | python3 -c 'import json, sys; print(json.load(sys.stdin)["formulae"][0]["versions"]["stable"])')"
+          test "$(flygraph --version)" = "{\"ok\":true,\"name\":\"flygraph\",\"version\":\"$(brew info --json=v2 flygraph-ai/tap/flygraph | python3 -c 'import json, sys; print(json.load(sys.stdin)["formulae"][0]["versions"]["stable"])')\"}"
           flygraph --version
