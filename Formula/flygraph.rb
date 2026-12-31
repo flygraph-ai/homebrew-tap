@@ -5,23 +5,23 @@ class Flygraph < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/flygraph-ai/flygraph/releases/download/v2.2.1/flygraph-v2.2.1-aarch64-apple-darwin.tar.gz"
-      sha256 "d1f8450ff4f4ef80fd30128b3acb760fe99138c45149db16230c10fed7fe81b4"
+      url "https://github.com/flygraph-ai/flygraph/releases/download/v3.0.0/flygraph-v3.0.0-aarch64-apple-darwin.tar.gz"
+      sha256 "0e34e28904bd7301c793656356fa8b18fdf98692d66c6f1a26fa157d6c58e8d1"
     end
     on_intel do
-      url "https://github.com/flygraph-ai/flygraph/releases/download/v2.2.1/flygraph-v2.2.1-x86_64-apple-darwin.tar.gz"
-      sha256 "d079a459ef401d05aff335cfcd4083fc5301ebf169abad803b18b210265dfe1a"
+      url "https://github.com/flygraph-ai/flygraph/releases/download/v3.0.0/flygraph-v3.0.0-x86_64-apple-darwin.tar.gz"
+      sha256 "663209b2e94d1326e9a5c3ab49575b0c5cd529a49e56d09d630abe879950b336"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/flygraph-ai/flygraph/releases/download/v2.2.1/flygraph-v2.2.1-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "e548b3a3bfefa23b27f77853198bf041520163c7229f3f08b505e9721966542c"
+      url "https://github.com/flygraph-ai/flygraph/releases/download/v3.0.0/flygraph-v3.0.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "70472d4447719972fbd5c4b5f503636a6d7f31c41763b19b58e3f444e15dac96"
     end
     on_intel do
-      url "https://github.com/flygraph-ai/flygraph/releases/download/v2.2.1/flygraph-v2.2.1-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "e495e3b7415469a2860ce65bd9e39806e20957e0423b810df686148d85269992"
+      url "https://github.com/flygraph-ai/flygraph/releases/download/v3.0.0/flygraph-v3.0.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "ff09a63212499356fafe74d0b4abb0d8766c64ed86db2296df597f84f13df616"
     end
   end
 
